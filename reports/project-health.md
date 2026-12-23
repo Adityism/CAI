@@ -2,8 +2,8 @@
 
 This generated snapshot records offline CI checks. It does not call Ollama, Hugging Face, Firebase, or Microsoft OAuth.
 
-Last run: `2026-12-22T11:54:40+00:00`  
-Source commit checked: `64cb6ca`
+Last run: `2026-12-23T11:42:42+00:00`  
+Source commit checked: `ec0c752`
 
 ## Checks
 
